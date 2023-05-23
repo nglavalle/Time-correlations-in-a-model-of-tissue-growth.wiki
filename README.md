@@ -1,5 +1,9 @@
 Welcome to the Time-correlations-in-a-model-of-tissue-growth wiki!
 
+Two Jupyter notebooks one in Julia and the other in python to support Lavalle NG et. al. 2023 
+The file repository contains two scripts (Principal Function.ipynb and non_markovian_numerical_evaluation.jl) for an explanation of what the functions in the scripts do, please refer to the scripts.
+
+
 Authors: 
 
 Natalia G. Lavalle
@@ -23,6 +27,3 @@ Departamento de Física, Facultad de Ciencias Exactas, Universidad Nacional de L
 
 Istituto dei Sistemi Complessi, Consiglio Nazionale delle Ricerche, via dei Taurini 19, 00185 Rome,Italy
          
-
-Two Jupyter notebooks one in Julia and the other in python to support Lavalle NG et. al. 2023 
-The file repository contains two scripts (Principal Function.ipynb and non_markovian_numerical_evaluation.jl) for an explanation of what the functions in the scripts do, please refer to the scripts.
