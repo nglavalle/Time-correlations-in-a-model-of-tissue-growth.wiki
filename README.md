@@ -6,7 +6,7 @@ The file repository contains two scripts (Principal Function.ipynb and non_marko
 
 Authors: 
 
-Natalia G. Lavalle
+**Natalia G. Lavalle**
  
 nglavalle@gmail.com
 
